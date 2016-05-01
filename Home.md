@@ -11,7 +11,7 @@ Current implemented Web Services:
  3. WADO-RS 
  4. WADO URI 
 
-**Note not all these services fully comply with the DICOM standard yet. For detailed information visit the DICOM Support page.**
+**For detailed information about what features are supported in each service check the [DICOM Support](https://github.com/Zaid-Safadi/DICOMcloud/wiki/DICOM-Support) wiki page**
 
 
 
