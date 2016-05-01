@@ -3,8 +3,8 @@ Detailed DICOM support will be tracked here on this page:
 # QIDO-RS
 |Feature   |  Support | Notes  |
 |----------|----------|-------|
-| application/dicom+xml  | Y  | supported as a return type  |
-| application/json       | Y  | supported as a return type  |
+| application/dicom+xml  | Y  |  |
+| application/json       | Y  | |
 | Studies                | Y  |
 | Series                 | Y  |
 | Instances              | Y  |
@@ -25,12 +25,12 @@ Detailed DICOM support will be tracked here on this page:
 |---------|---------|-------|
 | application/dicom+xml | Y | |
 | application/json | Y | |
-| transfer-syntax | N | Coming soon... |
+| transfer-syntax | N | |
 | Retrieve Study | Y | |
 | Retrieve Series | Y | |
 | Retrieve Instance | Y | |
 | Retreive Frames | Y | |
-| Retrieve Bulkdata | Y | Image data only for now |
+| Retrieve Bulkdata | Partial | Image data only. Original format |
 | Retrieve Metadata | Y | |
 
 # STOW-RS
