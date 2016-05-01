@@ -17,11 +17,14 @@ This project provide customized DICOM services and helper classes that is not av
 This project is the data storage and query layer. It contains the data models and backend services for storing and querying the DICOM data.
 The current implementation has built-in support for MS SQL Server and Azure SQL Database compatible. Other custom implementation can be created and plugged into the framework. 
 
-5. DICOMcloud.Pacs
+5. **DICOMcloud.Pacs:**
 This project is for building the DICOM server services (Store, Query, Retrieve...). 
-5. DICOMcloud.Wado.Models
+
+6. **DICOMcloud.Wado.Models:**
 This project contains the models used for the WADO/DICOM Web requests and responses as defined by the DICOM standard. This might be merged into the Wado.Core project.
-6. DICOMclould.Wado.Core
+
+7. **DICOMclould.Wado.Core:**
 This project has the implementation of the various DICOM web services, it process the requests and generate the proper responses.
-7. DICOMclould.Wado
+
+8. **DICOMclould.Wado:**
 This is an ASP.NET project that implements the RESTful Web API methods using the ApiController class.
