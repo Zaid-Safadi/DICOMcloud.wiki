@@ -14,7 +14,9 @@
 
 ## Roadmap
 Add required DICOM Web features 
+
 Fix bugs
+
 Integrate with existing Web Viewers: 
    1. [DWV](https://github.com/ivmartel/dwv): The WADO-URI endpoint can be loaded into this viewer to read and display DICOM images hosted by the server. Doesn't seem to support multi-frame images yet. 
 
