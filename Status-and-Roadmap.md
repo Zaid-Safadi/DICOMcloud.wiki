@@ -1,4 +1,4 @@
-## Current Status
+### Current Status
 
 * **master** Branch: Initial committed version
    - All Code Builds on github
@@ -12,7 +12,7 @@
    - Evaluation and Decisions: Pending
 
 
-## Roadmap
+### Roadmap
 * Add required DICOM Web features 
 * Fix bugs
 * Integrate with existing Web Viewers: 
