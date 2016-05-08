@@ -1,5 +1,8 @@
 Detailed DICOM support will be tracked here on this page:
 
+A detailed endpoints URLs with parameters can be viewed here:
+[https://dicomcloud.azurewebsites.net/help/](https://dicomcloud.azurewebsites.net/help/)
+
 # QIDO-RS
 |Feature   |  Support | Notes  |
 |----------|----------|-------|
