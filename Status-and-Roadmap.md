@@ -1,15 +1,15 @@
 ### Current Status
 
 * **master** Branch: Initial committed version
-   - All Code Builds on github
+   - Code Builds on github
    - server is published: completed. Check the [Home](https://github.com/Zaid-Safadi/DICOMcloud/wiki) wiki page for server endpoints URL.
-   - Main Demo Url: [dicomwebdemo.azurewebsites.net](dicomwebdemo.azurewebsites.net)
+   - Main Demo Url: [dicomweb.azurewebsites.net](dicomweb.azurewebsites.net)
 
 * **fo-dicom-integration** Branch: This branch is for integrating the code with fo-dicom as the DICOM toolkit 
    - Replace ClearCanvas with fo-dicom: completed
    - Code builds and committed to branch: completed
-   - Testing and fixing bugs: In Progress
-   - Evaluation and Decisions: Pending
+   - Testing and fixing bugs: In Progress 
+   - Evaluation: In-Progress - [Main Demo](http://dicomweb.azurewebsites.net/) is updated to select between both branches for testing
 
 
 ### Roadmap
