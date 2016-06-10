@@ -2,14 +2,21 @@
 
 The code is written in C# and .NET 4.5 using Visual Studio 2015 and is built with a modular architecture supporting Dependency Injection pattern. To build the framework you should open the solution file DICOMcloud.sln at the root level of the repository (in order to get all NuGet packages to the right directory)
 
-There is also a dependency on ClearCanvas library, only these two DLLs are needed:
+The master branch has a dependency on ClearCanvas library, only these two DLLs are needed:
 
 1. **ClearCanvas.dll**
 2. **ClearCanvas.Common.dll**
+3. Other ClearCanvas codecs
 
-You can find these two dependencies in the "Resources\Bin" directory.
+Although, ClearCanvas is a very robust and stable implementation, latest open source version has limitation with codecs and some Transfer Syntaxes, and the fact that it is not maintained anymore makes other libraries such as fo-dicom more attractive option.  
 
-Although, ClearCanvas is a very robust and stable implementation, I'm finding it hard to use the codecs efficiently and the fact that it is not supported anymore makes me look into other work. Current work is being done to evaluate if other open source libraries are out there that can replace ClearCanvas. 
+The fo-dicom-integration branch has a dependency on fo-dicom library replacing ClearCanvas, the following DLLs are needed:
+
+ 1. **Dicom.Core.dll**
+ 2. **Dicom.Platform.dll**
+ 3. **Dicom.Native.dll** or **Dicom.Native64.dll** based on your architecture.
+
+You can find these dependencies in the "Resources\Bin" directory.
 
 These projects are part of the framework:
 
