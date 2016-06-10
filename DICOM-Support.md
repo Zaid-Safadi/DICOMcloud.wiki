@@ -42,7 +42,7 @@ A detailed endpoints URLs with parameters can be viewed here:
 | application/dicom | Y | |
 | application/dicom+xml | Partial | Only for return type.
 | application/json | Partial | Only for return type. |
-| Multi-Part store | Y | can process multiple instances in single request
+| Multipart store | Y | can process multiple instances in single request
 
 # WADO-URI
 | Feature | Support | Notes |
