@@ -1,1 +1,18 @@
-## Coming soon...
+The code is built with .NET 4.5.2 and Visual Studio 2015. To build the code, open the solution file DICOMcloud.sln, this will load all the projects and let you build the required dependencies.
+
+In order to run the server, you will need to create a SQL database first and configure the DICOMcloud.Wado.WebAPI project. The database schema can be created in MS SQL Server or Azure Database by importing the the dacpac file DICOMcloud-schema.dacpac under DICOMcloud/Resources/Database/. 
+There are multiple ways to deploy/publish a dacpac file, here are some good URLs to get you started:
+
+Using SqlPackage.exe: http://stackoverflow.com/questions/20513530/how-to-publish-dacpac-file-to-a-sql-server-database-project-via-sqlpackage-exe-o
+
+using SQL Server 2012 with Management Studio: https://davejsteele.wordpress.com/2013/10/21/how-to-import-azure-bacpac-sql-backup-file-into-sql-server-2012/
+
+Deploy to Azure Database: https://azure.microsoft.com/en-us/documentation/articles/sql-database-import/
+
+Once you have your database ready, set the connection string in the [web.config](https://github.com/Zaid-Safadi/DICOMcloud/blob/fo-dicom-integration/DICOMcloud.Wado/Web.config) appSettings setions. 
+You will also need to set the storage location of your DICOM images in the appSettings. This cab be either a local file or an Azure blob storage connection. The code supports both formats. 
+You can find these two settings by searching for the word "TODO:"
+
+Now you can run the server from Visual Studio using IIS Express. Set the **DICOMcloud.Wado.WebApi** as your startup project and press F5. 
+
+**Continue...**
