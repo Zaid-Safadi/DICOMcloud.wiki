@@ -28,12 +28,12 @@ A detailed endpoints URLs with parameters can be viewed here:
 |---------|---------|-------|
 | application/dicom+xml | Y | |
 | application/json | Y | |
-| transfer-syntax | N | |
+| transfer-syntax | Y | |
 | Retrieve Study | Y | |
 | Retrieve Series | Y | |
 | Retrieve Instance | Y | |
 | Retreive Frames | Y | |
-| Retrieve Bulkdata | Partial | Image data only. Original format |
+| Retrieve Bulkdata | Y | header is missing Content-Location: {BulkDataURI} |
 | Retrieve Metadata | Y | |
 
 # STOW-RS
@@ -41,7 +41,7 @@ A detailed endpoints URLs with parameters can be viewed here:
 |---------|---------|-------|
 | application/dicom | Y | |
 | application/dicom+xml | Partial | Only for return type.
-| application/json | Partial | Only for return type. |
+| application/dicom+json | Partial | Only for return type. |
 | Multipart store | Y | can process multiple instances in single request
 
 # WADO-URI
@@ -51,7 +51,7 @@ A detailed endpoints URLs with parameters can be viewed here:
 | Frame Number | Y | |
 | Charset | N | |
 | Anonymize | N | |
-| Transfer Syntax | N | return same as stored. |
+| Transfer Syntax | Y |  |
 | Charset | N | |
 | Annotation | N | |
 | Rows | N | N | |
