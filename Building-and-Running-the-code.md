@@ -1,7 +1,11 @@
-The code is built with .NET 4.5.2 and Visual Studio 2015. To build the code, open the solution file DICOMcloud.sln, this will load all the projects and let you build the required dependencies.
+## 1. Open the Solution in Visual Studio 2015
+The code is built with .NET 4.5.2 and Visual Studio 2015. 
 
+To compile and run the code, open the solution file **DICOMcloud.sln**, this will load all the projects and let you build the code.
 
-In order to run the server, you will need to create a SQL database first and configure the DICOMcloud.Wado.WebAPI project. 
+## 2. Create The Database
+
+In order to run the server, you will need to create a SQL database first and configure the **DICOMcloud.Wado.WebAPI project**. 
 
 The database schema can be created in MS SQL Server or Azure Database by:
 
@@ -17,10 +21,23 @@ There are multiple ways to deploy/publish a dacpac file, here are some good URLs
 
  * Deploy to Azure Database: https://azure.microsoft.com/en-us/documentation/articles/sql-database-import/
 
-Once you have your database ready, set the connection string in the [web.config](https://github.com/Zaid-Safadi/DICOMcloud/blob/fo-dicom-integration/DICOMcloud.Wado/Web.config) appSettings setions. 
-You will also need to set the storage location of your DICOM images in the appSettings. This cab be either a local file or an Azure blob storage connection. The code supports both formats. 
+## 3. Update the configuration
+
+After you have your database created, you can configure the web application **DICOMcloud.Wado.WebAPI project** by updating the [web.config](https://github.com/Zaid-Safadi/DICOMcloud/blob/fo-dicom-integration/DICOMcloud.Wado/Web.config) appSettings setions:
+
+ * Set the connection string to your database:
+
+`<add key="app:PacsDataArchieve" value="TODO: ENTER YOUR SQL DATABASE CONNECTION STRING" />`
+
+
+ * Set the storage location of your DICOM images in the appSettings. This can be either a local file or an Azure blob storage connection. The code supports both formats. 
+
+`<add key="app:PacsStorageConnection" value="UseDevelopmentStorage=true;" />`
+
+`<add key="app:PacsStorageConnection" value="C:\DICOMcloud\Storage" />`
+
+
 You can find these two settings by searching for the word "TODO:"
 
+## 4. Run the DICOM Server
 Now you can run the server from Visual Studio using IIS Express. Set the **DICOMcloud.Wado.WebApi** as your startup project and press F5. 
-
-**Continue...**
