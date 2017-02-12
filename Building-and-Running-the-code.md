@@ -1,11 +1,14 @@
 The code is built with .NET 4.5.2 and Visual Studio 2015. To build the code, open the solution file DICOMcloud.sln, this will load all the projects and let you build the required dependencies.
 
-In order to run the server, you will need to create a SQL database first and configure the DICOMcloud.Wado.WebAPI project. The database schema can be created in MS SQL Server or Azure Database by:
 
-1. Use the project **DICOMcloud.SqlServerDatabase** to publish the database to any SQL server. This a Database project that contains the SQL scripts to create the database and can be published from Visual Studio to a SQL database (on-prem, Azure). This is the preferred and recommended method to create the database.
+In order to run the server, you will need to create a SQL database first and configure the DICOMcloud.Wado.WebAPI project. 
 
-2. (Obsolete) Importing the the dacpac file DICOMcloud-schema.dacpac under DICOMcloud/Resources/Database/. - I won't be maintaining this dacpac file and any database updates will go to the SqlServerDatabase project.
+The database schema can be created in MS SQL Server or Azure Database by:
 
+1. Use the project **DICOMcloud.SqlServerDatabase** to directly publish the database to any SQL server from Visual Studio. 
+This a SQL Server Database project that contains the SQL scripts to create the database and can be published from Visual Studio to a SQL database (on-prem, Azure). For more details about this approach you can check  this [CodeProject Post](https://www.codeproject.com/articles/825831/sql-server-database-development-in-visual-studio)
+
+2. The build output of the **DICOMcloud.SqlServerDatabase** project produces a dacbac file "DICOMcloud.SqlServerDatabase.dacbac" under .\DICOMcloud.SqlServerDatabase\bin\_{configuration}_.
 There are multiple ways to deploy/publish a dacpac file, here are some good URLs to get you started:
 
  * Using SqlPackage.exe: http://stackoverflow.com/questions/20513530/how-to-publish-dacpac-file-to-a-sql-server-database-project-via-sqlpackage-exe-o
