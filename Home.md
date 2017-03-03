@@ -6,9 +6,9 @@ The server implementation is optimized for fast image query and retrieval in ord
 The server stores the DICOM datasets query metadata to a SQL database and can be configured to store the complete DICOM file to either a File system or Azure Blob Storage.
 
 Current implemented Web Services:
- 1. STOW –RS : Endpoint URL https://dicomcloud.azurewebsites.net/stowrs
+ 1. STOW –RS : Endpoint URL https://dicomcloud.azurewebsites.net/stowrs/
 
- 2. QIDO-RS  : https://dicomcloud.azurewebsites.net/qidors/  
+ 2. QIDO-RS  : https://dicomcloud.azurewebsites.net/qidors/
 
 Example: [qidors/studies?00200010=&00080020=&00100010=&00100020=](https://dicomcloud.azurewebsites.net/qidors/studies?00200010=&00080020=&00100010=&00100020=)
 
@@ -16,7 +16,7 @@ Example: [qidors/studies?00200010=&00080020=&00100010=&00100020=](https://dicomc
 
 Retrieve Instance Metadata Example: [ wadors/studies/1.3.12.2.1107.5.1.4.80111.30000014050605254326500000013/series/1.3.12.2.1107.5.1.4.80111.30000014050605275193700000496/instances/1.3.12.2.1107.5.1.4.80111.30000014050605275193700000650/metadata](https://dicomcloud.azurewebsites.net/wadors/studies/1.3.12.2.1107.5.1.4.80111.30000014050605254326500000013/series/1.3.12.2.1107.5.1.4.80111.30000014050605275193700000496/instances/1.3.12.2.1107.5.1.4.80111.30000014050605275193700000650/metadata)
 
- 4. WADO URI : https://dicomcloud.azurewebsites.net/api/wadouri
+ 4. WADO URI : https://dicomcloud.azurewebsites.net/api/wadouri/
 
 Retrieve Instance Example: [ /api/wadouri?RequestType=wado&studyUID=1.3.12.2.1107.5.1.4.80111.30000014050605254326500000013&seriesUID=1.3.12.2.1107.5.1.4.80111.30000014050605275193700000496&objectUID=1.3.12.2.1107.5.1.4.80111.30000014050605275193700000650&contentType=application/dicom](https://dicomcloud.azurewebsites.net/api/wadouri?RequestType=wado&studyUID=1.3.12.2.1107.5.1.4.80111.30000014050605254326500000013&seriesUID=1.3.12.2.1107.5.1.4.80111.30000014050605275193700000496&objectUID=1.3.12.2.1107.5.1.4.80111.30000014050605275193700000650&contentType=application/dicom)
 
