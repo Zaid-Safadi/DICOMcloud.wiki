@@ -1,7 +1,7 @@
 Detailed DICOM support will be tracked here on this page:
 
 A detailed endpoints URLs with parameters can be viewed here:
-[https://dicomcloud.azurewebsites.net/help/](https://dicomcloud.azurewebsites.net/help/)
+[https://dicomcloud.azurewebsites.net/swagger/](https://dicomcloud.azurewebsites.net/swagger/)
 
 # QIDO-RS
 |Feature   |  Support | Notes  |
@@ -40,8 +40,8 @@ A detailed endpoints URLs with parameters can be viewed here:
 | Feature | Support | Notes |
 |---------|---------|-------|
 | application/dicom | Y | |
-| application/dicom+xml | Partial | Only for return type.
-| application/dicom+json | Partial | Only for return type. |
+| application/dicom+xml | Y | |
+| application/dicom+json | Y | |
 | Multipart store | Y | can process multiple instances in single request
 
 # WADO-URI
